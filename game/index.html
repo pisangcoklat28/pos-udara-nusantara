@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POS UDARA NUSANTARA — Surat Terakhir Si Kunang</title>
+<meta name="description" content="Terbangkan pesawat pos kayu Si Kunang menembus cincin emas di enam pulau Nusantara, antar empat surat, dan mendarat lembut di Makassar sebelum senja habis.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231d1440'/%3E%3Cellipse cx='32' cy='34' rx='26' ry='7' fill='%23f6c453'/%3E%3Cellipse cx='32' cy='32' rx='8' ry='20' fill='%23d64541'/%3E%3Crect x='24' y='38' width='16' height='11' rx='2' fill='%23fff3d6'/%3E%3Ccircle cx='32' cy='43' r='3' fill='%23c23b31'/%3E%3C/svg%3E">
+<style>
+  html, body {
+    margin: 0;
+    min-height: 100%;
+    background: #120c33;
+    color: #fff3d6;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px;
+    box-sizing: border-box;
+    background: radial-gradient(1100px 620px at 50% 18%, #3d256e 0%, #120c33 62%);
+  }
+  canvas {
+    width: min(1280px, 100%);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 3px solid #f6c453;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+    touch-action: none;
+    cursor: pointer;
+  }
+  p.hint {
+    margin: 0;
+    font-size: 15px;
+    color: #cdbcf5;
+    text-align: center;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="POS UDARA NUSANTARA: permainan terbang pesawat pos Si Kunang melintasi enam pulau Nusantara"></canvas>
+<p class="hint">←→ miring · ↑↓ naik/turun · Shift/Ctrl gas · tahan mouse untuk kemudi · M suara · antar 4 surat lalu mendarat di Makassar</p>
+<p id="status" class="sr-only" aria-live="polite"></p>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
